@@ -6,7 +6,7 @@ FILES
 - style.css        Layout, colors, responsive design, CSS Christmas tree
 - javascript.js   Falling snow, music controls, surprise message
 - assets/christmas-scene.png   Original generated Christmas artwork
-- assets/christmas.mp3         Add your chosen music file here
+- assets/christmas.mp3.mp3        Add your chosen music file here
 
 HOW TO RUN
 1. Extract the ZIP file.
