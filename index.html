@@ -1,0 +1,268 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071b2e">
+
+  <title>Merry Christmas, My Love ❤️</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="snow-layer" aria-hidden="true" id="snowLayer"></div>
+
+  <main class="page">
+
+    <header class="topline">
+      <span class="mini-star">✦</span>
+      <span>A little Christmas surprise</span>
+      <span class="mini-star">✦</span>
+    </header>
+
+    <section class="hero">
+
+      <!-- CHRISTMAS TREE -->
+      <div class="tree-side">
+
+        <p class="eyebrow">A season full of magic</p>
+
+        <h1>For my <span>favorite</span> person</h1>
+
+        <div class="tree-scene" aria-label="A decorated Christmas tree">
+
+          <div class="star">★</div>
+
+          <div class="tree tree-one"></div>
+          <div class="tree tree-two"></div>
+          <div class="tree tree-three"></div>
+
+          <div class="garland garland-one"></div>
+          <div class="garland garland-two"></div>
+          <div class="garland garland-three"></div>
+
+          <span class="ornament o1">●</span>
+          <span class="ornament o2">●</span>
+          <span class="ornament o3">●</span>
+          <span class="ornament o4">●</span>
+          <span class="ornament o5">●</span>
+          <span class="ornament o6">●</span>
+          <span class="ornament o7">●</span>
+          <span class="ornament o8">●</span>
+
+          <div class="trunk"></div>
+          <div class="tree-shadow"></div>
+
+          <div class="gift gift-a"><i></i></div>
+          <div class="gift gift-b"><i></i></div>
+          <div class="gift gift-c"><i></i></div>
+
+        </div>
+
+        <p class="tree-caption">
+          Made with love, just for you <span>♥</span>
+        </p>
+
+      </div>
+
+
+      <!-- LOVE MESSAGE -->
+      <div class="message-side">
+
+        <div class="message-card">
+
+          <div class="card-sparkle">✧</div>
+
+          <p class="eyebrow">
+            To the girl who makes my world brighter
+          </p>
+
+          <h2>
+            Merry Christmas<span class="heart"> ♥</span>
+          </h2>
+
+          <p class="dear">
+            My dearest <span id="girlfriendName">Love</span>,
+          </p>
+
+          <p class="wish">
+            May your Christmas be filled with warmth, laughter,
+            beautiful surprises, and every little thing that makes
+            you smile. Thank you for bringing so much happiness
+            into my life.
+          </p>
+
+          <p class="wish">
+            No gift under the tree could ever be as special as
+            having you in my life. I hope all your dreams shine
+            as brightly as the Christmas lights.
+          </p>
+
+          <p class="closing">
+            You are my favorite part of every season. ❤️
+          </p>
+
+          <div class="signature">
+            With all my love,
+            <span>Always yours</span>
+          </div>
+
+        </div>
+
+
+        <!-- BUTTONS AND MUSIC -->
+        <div class="controls">
+
+          <button class="music-button" id="musicButton" type="button">
+            <span id="musicIcon">▶</span>
+            <span id="musicLabel">Play our Christmas music</span>
+          </button>
+
+          <p class="music-note" id="musicNote">
+            Enjoy our Christmas music ❤️
+          </p>
+
+          <div class="extra-buttons">
+
+            <button class="surprise-button" id="surpriseButton" type="button">
+              Open a little surprise ✨
+            </button>
+
+            <button class="photo-button" id="photoButton" type="button">
+              📸 See our special memory
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- CHRISTMAS MEMORY -->
+    <section class="memory">
+
+      <img
+        src="assets/christmas-scene.png"
+        alt="A cozy Christmas tree and romantic Christmas greeting"
+      >
+
+      <div>
+
+        <p class="eyebrow">A little wish for us</p>
+
+        <h3>More memories, more laughter, more love.</h3>
+
+        <p>
+          May this holiday be one of many beautiful chapters
+          we share together.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <footer>
+      Made especially for you <span>♥</span> Merry Christmas!
+    </footer>
+
+  </main>
+
+
+  <!-- SURPRISE MESSAGE POPUP -->
+  <div
+    class="modal"
+    id="surpriseModal"
+    aria-hidden="true"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+  >
+
+    <div class="modal-card">
+
+      <button class="modal-close" id="closeModal" aria-label="Close surprise">
+        ×
+      </button>
+
+      <div class="modal-heart">💝</div>
+
+      <p class="eyebrow">One more thing...</p>
+
+      <h2 id="modalTitle">My wish is you.</h2>
+
+      <p>
+        Whatever the next year brings, I hope we keep choosing
+        happiness, kindness, and each other. I love you! ❤️
+      </p>
+
+      <button class="surprise-button" id="modalOkay">
+        Aww ❤️
+      </button>
+
+    </div>
+
+  </div>
+
+
+  <!-- PERSONAL PHOTO POPUP -->
+  <div
+    class="modal photo-modal"
+    id="photoModal"
+    aria-hidden="true"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="photoTitle"
+  >
+
+    <div class="photo-modal-card">
+
+      <button class="modal-close" id="closePhoto" aria-label="Close photo">
+        ×
+      </button>
+
+      <p class="eyebrow">A memory I want to keep</p>
+
+      <h2 id="photoTitle">
+        My favorite moment with you ❤️
+      </h2>
+
+      <img
+        src="assets/our-special-memory.jpg"
+        alt="A special photo memory together"
+      >
+
+      <p class="photo-caption">
+        Every little moment with you means the world to me.
+        Merry Christmas, my love. ❤️
+      </p>
+
+    </div>
+
+  </div>
+
+
+  <!-- CHRISTMAS BACKGROUND MUSIC -->
+  <audio id="christmasMusic"
+       src="assets/christmas.mp3.mp3"
+       autoplay
+       loop
+       preload="auto">
+</audio>
+
+  <!-- JAVASCRIPT -->
+  <script src="javascript.js"></script>
+
+</body>
+</html>
